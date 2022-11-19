@@ -4,6 +4,6 @@ Welcome to the teras_modpack wiki!
 * Jar
 * install dependencies
 * install additional packages
-* set up teleportation mod permissions client-side
+* [[Teleportation setup]] set up teleportation mod permissions client-side
 
 
