@@ -7,3 +7,7 @@ Welcome to the teras_modpack wiki!
 * [[Teleportation setup]] set up teleportation mod permissions client-side
 
 
+* Optional client-side mods
+    * Inventory Profiles Next (XXX)
+    * FreeCam by Zergatul
+    * 
