@@ -1,6 +1,6 @@
 Welcome to the teras_modpack wiki!
 
-* ATLauncher
+* [[ATLauncher]]
 * Jar
 * install dependencies
 * install additional packages
