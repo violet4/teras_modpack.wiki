@@ -10,4 +10,4 @@ Welcome to the teras_modpack wiki!
 * Optional client-side mods
     * Inventory Profiles Next (XXX)
     * FreeCam by Zergatul
-    * 
+    * Light Overlay
